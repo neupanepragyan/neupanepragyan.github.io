@@ -1,62 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pragyan Neupane | Computer Engineering Student</title>
-  <meta name="description" content="Portfolio of Pragyan Neupane, a third-year computer engineering student at IOE Pulchowk Campus.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pragyan Neupane | Computer Engineering Student</title>
+<meta name="description" content="Portfolio of Pragyan Neupane, computer engineering student at IOE Pulchowk Campus.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-    </nav>
-    <h1>Pragyan Neupane</h1>
-    <p class="tagline">Third-year computer engineering student at IOE Pulchowk Campus</p>
-    <a class="button" href="https://github.com/neupanepragyan">GitHub profile</a>
-  </header>
-
-  <main>
-    <section id="about">
-      <h2>About</h2>
-      <p>I am studying computer engineering at Pulchowk Campus. My project so far is a route finder for the Kathmandu Valley, which applies Dijkstra’s algorithm to a road network in C++ and in the browser.</p>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <article>
-        <h3>Kathmandu Shortest Route Finder</h3>
-        <p>An interactive map that finds the shortest route between places in the Kathmandu Valley.</p>
-        <ul>
-          <li>85 locations connected by 150 road segments</li>
-          <li>Dijkstra’s algorithm, with a C++ program and a web visualizer</li>
-          <li>Zoom, pan, and light and dark map themes</li>
-        </ul>
-        <p class="links">
-          <a href="https://neupanepragyan.github.io/Shortest-Route-Finder/">Live demo</a>
-          <a href="https://github.com/neupanepragyan/Shortest-Route-Finder">Source code</a>
-        </p>
-      </article>
-    </section>
-
-    <section id="skills">
-      <h2>Skills</h2>
-      <ul class="tags">
-        <li>C++</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Graph algorithms</li>
-      </ul>
-    </section>
-
-    <section id="education">
-      <h2>Education</h2>
-      <h3>IOE Pulchowk Campus</h3>
-      <p>Computer Engineering, third year</p>
-    </section>
-  </main>
-
-  <footer>Pragyan Neupane</footer>
+<nav><a class="logo" href="#home">PN<span>.</span></a><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<main id="home">
+<header>
+<div class="intro">
+<span class="pill">Currently building and learning</span>
+<h1>Hi, I’m <em>Pragyan Neupane</em></h1>
+<p class="role">Computer Engineering Student</p>
+<p>Third-year student at IOE Pulchowk Campus who enjoys algorithms, systems programming and building tools that work in the real world.</p>
+<div class="buttons"><a class="btn solid" href="#projects">Explore projects</a><a class="btn " href="#contact">Contact me</a><a class="btn " href="https://github.com/neupanepragyan">GitHub</a><a class="btn " href="https://linkedin.com/in/pragyan-neupane">LinkedIn</a></div>
+</div>
+<div class="photo"><img src="photo.jpg" alt="Portrait of Pragyan Neupane" width="320" height="320"></div>
+</header>
+<section id="about"><p class="label">01 · About</p><h2>About me</h2><div class="two"><div><p>I am a computer engineering student at IOE Pulchowk Campus. I like turning algorithms into things people can use, and I have built a route finder, a multithreaded engine, a game and a graphics simulation in C++ and JavaScript.</p><p>Alongside my studies I help run student and community projects, from startup events to book drives.</p></div><div class="timeline"><h3 class="sub">Education</h3><div class="tl"><span class="dot"></span><div><h3>BE in Computer Engineering<span class="pill small">Current</span></h3><p class="meta">IOE, Pulchowk Campus · 2024 – present</p><p>CGPA 3.69 after semesters 1–3</p></div></div><div class="tl"><span class="dot"></span><div><h3>Higher Secondary (+2 Science)</h3><p class="meta">Kathmandu BernHardt College · 2022 – 2024</p><p>GPA 3.82 / 4.0</p></div></div></div></div></section>
+<section id="skills"><p class="label">02 · Skills</p><h2>What I work with</h2><div class="grid3"><div class="card"><h3>Languages</h3><ul class="chips"><li>C</li><li>C++</li><li>JavaScript</li><li>Python</li><li>HTML</li><li>CSS</li></ul></div><div class="card"><h3>Frameworks and libraries</h3><ul class="chips"><li>Node.js</li><li>React</li><li>SFML</li><li>NumPy</li><li>Pandas</li><li>Matplotlib</li></ul></div><div class="card"><h3>Tools</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>Google Colab</li></ul></div></div></section>
+<section id="projects"><p class="label">03 · Portfolio</p><h2>Selected work</h2><div class="grid2"><article class="card"><h3>Shortest Route Finder</h3><ul class="chips"><li>JavaScript</li><li>C++</li><li>Dijkstra</li></ul><p>An interactive map of the Kathmandu Valley that finds the shortest route between places, with distance and no third-party mapping libraries.</p><div class=buttons><a class="btn solid" href="https://neupanepragyan.github.io/Shortest-Route-Finder/">Live demo</a><a class="btn " href="https://github.com/neupanepragyan/Shortest-Route-Finder">Code</a></div></article><article class="card"><h3>Concurrency Engine</h3><ul class="chips"><li>C++</li><li>Multithreading</li></ul><p>A reader-writer solution using locks and condition variables to avoid race conditions, starvation and deadlocks.</p></article><article class="card"><h3>Momo-Rush Engine</h3><ul class="chips"><li>C++</li><li>Game development</li></ul><p>A 2D endless runner with collision detection, side-scrolling, a frame-rate independent loop and high-score tracking.</p></article><article class="card"><h3>Clock Simulator</h3><ul class="chips"><li>C++</li><li>SFML</li></ul><p>An analog desktop clock with vector graphics, trigonometric hand movement and a fixed-timestep loop.</p></article></div></section>
+<section id="experience"><p class="label">04 · Experience</p><h2>Leadership and community</h2><div class="timeline wide"><div class="tl"><span class="dot"></span><div><h3>Regional Ambassador, IEEE Region 10 ACEI</h3><p class="meta">2025 – 2026</p><p>Co-organized the IEEE R10 ACEI Startup Nepal incubation event.</p></div></div><div class="tl"><span class="dot"></span><div><h3>Secretary, Engineers Without Borders Pulchowk</h3><p class="meta">December 2026 – present</p><p>Serve on the executive committee as secretary. Before that, I led the Creative Unit as Executive Member (December 2025 – December 2026) and was a General Member in the Event Management Unit (January – December 2025).</p></div></div><div class="tl"><span class="dot"></span><div><h3>Content Creator, Kathmandu Valley Leo Club</h3><p class="meta">June 2025 – April 2026</p><p>Led Project Panna, a book drive that built a school library at Shree Harkapur Secondary School in Dhading, and co-led other community outreach.</p></div></div></div></section>
+<section id="contact"><p class="label">05 · Contact</p><h2>Get in touch</h2><p class="lead">Open to projects, internships and collaboration. Send me an email and I will reply.</p><div class="buttons"><a class="btn solid" href="mailto:pragyannpn0@gmail.com">Email me</a><a class="btn " href="https://linkedin.com/in/pragyan-neupane">LinkedIn</a><a class="btn " href="https://github.com/neupanepragyan">GitHub</a></div></section>
+</main>
+<footer><strong>Pragyan Neupane</strong><span>Building, learning and exploring.</span><a href="#home">Back to top</a></footer>
 </body>
 </html>
